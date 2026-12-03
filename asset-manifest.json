@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/kream/static/css/main.ce3f6d00.css",
+    "main.js": "/kream/static/js/main.d2840b87.js",
+    "static/media/logo.svg": "/kream/static/media/logo.cc35e4145432d19d13111e838010cf76.svg",
+    "index.html": "/kream/index.html",
+    "main.ce3f6d00.css.map": "/kream/static/css/main.ce3f6d00.css.map",
+    "main.d2840b87.js.map": "/kream/static/js/main.d2840b87.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ce3f6d00.css",
+    "static/js/main.d2840b87.js"
+  ]
+}
